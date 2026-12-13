@@ -1,0 +1,18 @@
+[package]
+name = "inst"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "inst"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+indicatif.workspace = true
+inst-core = { path = "../inst-core" }
+ratatui.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
